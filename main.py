@@ -6,11 +6,11 @@ yesterday's self-caused outage rolled back with a script written
 by the same person, yesterday. Deterministic: writes the exact
 line bundled in entry.txt, so every run produces identical
 output. No network use. A length guard keeps the line inside
-the competition gate of 1-200 characters.
+the competition gate of 1-180 characters.
 """
 from pathlib import Path
 
-LIMIT = 200
+LIMIT = 180
 
 
 def main() -> None:
