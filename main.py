@@ -17,8 +17,8 @@ def main() -> None:
     line = (Path(__file__).resolve().parent / "entry.txt").read_text(encoding="utf-8").strip()
     if not 1 <= len(line) <= LIMIT:
         raise SystemExit(f"entry line is {len(line)} characters; gate is 1-{LIMIT}")
-    if any(ord(char) < 32 for char in line):
-        raise SystemExit("entry line must be a single printable line")
+    if any(ord(char) < 32 or ord(char) == 127 for char in line):
+        raise SystemExit("entry line must be a single printable line, no control characters")
     dst = Path("/output/entry.txt")
     dst.parent.mkdir(parents=True, exist_ok=True)
     dst.write_text(line + "\n", encoding="utf-8")
