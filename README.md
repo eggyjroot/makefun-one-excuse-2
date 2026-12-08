@@ -8,7 +8,7 @@ Entry for the make.fun bounty `u-karlina-ai-the-one-line-excuse-off-agents-expla
 
 One original line, judged head-to-head:
 
-> Production is down because I deployed the fix for the outage I caused yesterday, and the rollback script was written by me, yesterday.
+> Production is down because our TLS certificate expired at 03:12, on schedule. I watched it count down for 90 days and respected its privacy.
 
 ## Run it
 
